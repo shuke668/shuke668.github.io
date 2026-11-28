@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T04:53:55.027Z",
-  "scanned": 22,
-  "written": 44,
+  "updated_at": "2026-11-28T18:23:16.130Z",
+  "scanned": 27,
+  "written": 54,
   "source_count": 16,
-  "today_count": 39,
+  "today_count": 14,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,7 +20,7 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -32,19 +32,19 @@
     {
       "name": "The Verge",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -92,13 +92,13 @@
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     }
   ]
