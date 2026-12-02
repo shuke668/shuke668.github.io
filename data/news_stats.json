@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T12:03:09.052Z",
-  "scanned": 43,
-  "written": 86,
+  "updated_at": "2026-12-02T18:25:37.975Z",
+  "scanned": 45,
+  "written": 90,
   "source_count": 16,
-  "today_count": 43,
+  "today_count": 22,
   "sources": [
     {
       "name": "Hacker News",
@@ -14,7 +14,7 @@
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
