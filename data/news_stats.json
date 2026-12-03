@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T18:25:37.975Z",
-  "scanned": 45,
-  "written": 90,
+  "updated_at": "2026-12-03T22:15:38.707Z",
+  "scanned": 46,
+  "written": 92,
   "source_count": 16,
-  "today_count": 22,
+  "today_count": 31,
   "sources": [
     {
       "name": "Hacker News",
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
