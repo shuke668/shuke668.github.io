@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T22:15:38.707Z",
-  "scanned": 46,
-  "written": 92,
+  "updated_at": "2026-12-04T11:39:09.137Z",
+  "scanned": 36,
+  "written": 72,
   "source_count": 16,
-  "today_count": 31,
+  "today_count": 67,
   "sources": [
     {
       "name": "Hacker News",
@@ -14,7 +14,7 @@
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
@@ -26,7 +26,7 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     },
     {
@@ -86,19 +86,19 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     }
   ]
