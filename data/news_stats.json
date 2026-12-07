@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T04:28:34.339Z",
-  "scanned": 30,
-  "written": 60,
+  "updated_at": "2026-12-07T16:05:45.304Z",
+  "scanned": 34,
+  "written": 68,
   "source_count": 16,
-  "today_count": 29,
+  "today_count": 3,
   "sources": [
     {
       "name": "Hacker News",
@@ -26,7 +26,7 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -86,19 +86,19 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     }
   ]
