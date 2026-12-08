@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T08:29:48.143Z",
+  "updated_at": "2026-12-08T22:01:58.738Z",
   "scanned": 39,
-  "written": 78,
+  "written": 76,
   "source_count": 16,
-  "today_count": 42,
+  "today_count": 31,
   "sources": [
     {
       "name": "Hacker News",
@@ -14,7 +14,7 @@
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
@@ -26,8 +26,8 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 1,
-      "error": ""
+      "items": 2,
+      "error": "Cannot access 'ENTITIES' before initialization"
     },
     {
       "name": "The Verge",
@@ -38,13 +38,13 @@
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
