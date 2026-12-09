@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T22:01:58.738Z",
-  "scanned": 39,
-  "written": 76,
+  "updated_at": "2026-12-09T07:52:14.585Z",
+  "scanned": 29,
+  "written": 58,
   "source_count": 16,
-  "today_count": 31,
+  "today_count": 59,
   "sources": [
     {
       "name": "Hacker News",
@@ -14,7 +14,7 @@
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
@@ -26,31 +26,31 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 2,
-      "error": "Cannot access 'ENTITIES' before initialization"
+      "items": 1,
+      "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 3,
-      "error": ""
+      "items": 0,
+      "error": "Cannot access 'ENTITIES' before initialization"
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "error": ""
     },
     {
       "name": "BBC World",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -86,19 +86,19 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     }
   ]
