@@ -26,7 +26,7 @@
         <span class="stat-num">{{ len $items }}</span>
         <span class="stat-label">TOTAL</span>
       </div>
-      {{ with site.Data.news_stats }}
+      {{ with hugo.Data.news_stats }}
       <div class="stat">
         <span class="stat-num">{{ .today_count | default 0 }}</span>
         <span class="stat-label">TODAY</span>
@@ -36,7 +36,7 @@
         <span class="stat-label">SOURCES</span>
       </div>
       {{ end }}
-      {{ with site.Data.news_stats }}{{ with .updated_at }}
+      {{ with hugo.Data.news_stats }}{{ with .updated_at }}
       <div class="stat stat-time">
         <span class="stat-num">{{ (time .).Format "15:04" }}</span>
         <span class="stat-label">{{ i18n "last_updated" }}</span>
