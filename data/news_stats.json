@@ -1,104 +1,104 @@
 {
-  "updated_at": "2026-12-09T08:06:00.968Z",
-  "scanned": 1,
-  "written": 2,
+  "updated_at": "2026-12-09T23:30:27.592Z",
+  "scanned": 42,
+  "written": 84,
   "source_count": 16,
-  "today_count": 61,
+  "today_count": 31,
   "sources": [
     {
       "name": "Hacker News",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
-      "error": "Cannot access 'ENTITIES' before initialization"
+      "items": 3,
+      "error": ""
     },
     {
       "name": "爱范儿",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "少数派",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "BBC World",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "Al Jazeera",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "The Guardian World",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "NYT World",
-      "ok": true,
-      "items": 0,
-      "error": ""
-    },
-    {
-      "name": "华尔街见闻",
       "ok": true,
       "items": 1,
       "error": ""
     },
     {
+      "name": "少数派",
+      "ok": true,
+      "items": 1,
+      "error": ""
+    },
+    {
+      "name": "BBC World",
+      "ok": true,
+      "items": 3,
+      "error": ""
+    },
+    {
+      "name": "Al Jazeera",
+      "ok": true,
+      "items": 3,
+      "error": ""
+    },
+    {
+      "name": "The Guardian World",
+      "ok": true,
+      "items": 3,
+      "error": ""
+    },
+    {
+      "name": "NYT World",
+      "ok": true,
+      "items": 3,
+      "error": ""
+    },
+    {
+      "name": "华尔街见闻",
+      "ok": true,
+      "items": 3,
+      "error": ""
+    },
+    {
       "name": "钛媒体",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "Defense News",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     }
   ]
