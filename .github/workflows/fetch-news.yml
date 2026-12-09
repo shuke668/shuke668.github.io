@@ -2,8 +2,8 @@ name: fetch-news
 
 on:
   schedule:
-    # UTC 23:30 / 04:30 / 10:30 → 北京时间 07:30 / 12:30 / 18:30
-    - cron: "30 23,4,10 * * *"
+    # 每小时一次，避开整点高峰；去重逻辑保证不会重复入库
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -25,10 +25,6 @@ jobs:
         run: npm install --no-save rss-parser js-yaml
 
       - name: Fetch
-        env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
-          LLM_MODEL: ${{ vars.LLM_MODEL }}
         run: node scripts/fetch-news.mjs
 
       - name: Commit
@@ -42,6 +38,8 @@ jobs:
           fi
 
   # GITHUB_TOKEN 推送的 commit 不会再触发 deploy 的 push 事件，这里显式调用
+  # 即使抓取失败也照常部署，保证站点不会停在旧版本
   deploy:
     needs: fetch
+    if: always()
     uses: ./.github/workflows/deploy.yml
