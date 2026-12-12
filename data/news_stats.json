@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T07:39:47.731Z",
-  "scanned": 39,
-  "written": 78,
+  "updated_at": "2026-12-12T01:36:55.908Z",
+  "scanned": 43,
+  "written": 86,
   "source_count": 16,
-  "today_count": 38,
+  "today_count": 35,
   "sources": [
     {
       "name": "Hacker News",
@@ -26,7 +26,7 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,13 +62,13 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "NYT World",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
