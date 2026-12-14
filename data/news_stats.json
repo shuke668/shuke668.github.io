@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T22:55:42.800Z",
-  "scanned": 23,
-  "written": 46,
+  "updated_at": "2026-12-14T10:51:04.458Z",
+  "scanned": 29,
+  "written": 58,
   "source_count": 16,
-  "today_count": 14,
+  "today_count": 43,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,31 +20,31 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "name": "华尔街见闻",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
