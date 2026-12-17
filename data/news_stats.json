@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T17:14:44.632Z",
-  "scanned": 34,
-  "written": 68,
+  "updated_at": "2026-12-17T21:22:07.300Z",
+  "scanned": 25,
+  "written": 50,
   "source_count": 16,
-  "today_count": 17,
+  "today_count": 42,
   "sources": [
     {
       "name": "Hacker News",
@@ -26,7 +26,7 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "钛媒体",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
