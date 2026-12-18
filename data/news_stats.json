@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T08:25:40.215Z",
-  "scanned": 24,
-  "written": 48,
+  "updated_at": "2026-12-18T15:50:10.170Z",
+  "scanned": 32,
+  "written": 62,
   "source_count": 16,
-  "today_count": 90,
+  "today_count": 121,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,31 +20,31 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -74,19 +74,19 @@
     {
       "name": "华尔街见闻",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
       "name": "钛媒体",
       "ok": true,
       "items": 3,
-      "error": ""
+      "error": "Cannot access 'ENTITIES' before initialization"
     },
     {
       "name": "Defense News",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
@@ -98,7 +98,7 @@
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     }
   ]
