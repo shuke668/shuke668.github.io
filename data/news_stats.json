@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T15:50:10.170Z",
-  "scanned": 32,
-  "written": 62,
+  "updated_at": "2026-12-18T20:36:10.843Z",
+  "scanned": 25,
+  "written": 50,
   "source_count": 16,
-  "today_count": 121,
+  "today_count": 25,
   "sources": [
     {
       "name": "Hacker News",
@@ -14,37 +14,37 @@
     {
       "name": "Ars Technica",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -62,37 +62,37 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "NYT World",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
       "name": "华尔街见闻",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "钛媒体",
       "ok": true,
-      "items": 3,
-      "error": "Cannot access 'ENTITIES' before initialization"
+      "items": 0,
+      "error": ""
     },
     {
       "name": "Defense News",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
