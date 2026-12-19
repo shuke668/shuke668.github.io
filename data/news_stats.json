@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T20:36:10.843Z",
-  "scanned": 25,
-  "written": 50,
+  "updated_at": "2026-12-19T00:38:37.205Z",
+  "scanned": 21,
+  "written": 42,
   "source_count": 16,
-  "today_count": 25,
+  "today_count": 46,
   "sources": [
     {
       "name": "Hacker News",
@@ -32,7 +32,7 @@
     {
       "name": "The Verge",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": ""
     },
     {
@@ -98,7 +98,7 @@
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": ""
     }
   ]
