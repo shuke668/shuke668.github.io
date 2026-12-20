@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T01:09:07.474Z",
-  "scanned": 9,
-  "written": 18,
+  "updated_at": "2026-12-20T06:31:58.283Z",
+  "scanned": 19,
+  "written": 38,
   "source_count": 16,
-  "today_count": 30,
+  "today_count": 49,
   "sources": [
     {
       "name": "Hacker News",
@@ -38,7 +38,7 @@
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,25 +62,25 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "NYT World",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
       "name": "华尔街见闻",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "钛媒体",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": ""
     },
     {
