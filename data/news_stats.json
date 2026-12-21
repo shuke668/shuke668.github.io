@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T09:14:30.706Z",
-  "scanned": 21,
-  "written": 42,
+  "updated_at": "2026-12-21T19:13:17.800Z",
+  "scanned": 37,
+  "written": 74,
   "source_count": 16,
-  "today_count": 59,
+  "today_count": 24,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,37 +20,37 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": ""
     },
     {
       "name": "BBC World",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
@@ -86,19 +86,19 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     }
   ]
