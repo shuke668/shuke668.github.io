@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T06:20:35.853Z",
-  "scanned": 17,
-  "written": 34,
+  "updated_at": "2026-12-25T14:51:11.749Z",
+  "scanned": 25,
+  "written": 50,
   "source_count": 16,
-  "today_count": 44,
+  "today_count": 69,
   "sources": [
     {
       "name": "Hacker News",
@@ -26,19 +26,19 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
