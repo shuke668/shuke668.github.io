@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T20:37:39.096Z",
-  "scanned": 13,
-  "written": 26,
+  "updated_at": "2026-12-26T01:17:17.457Z",
+  "scanned": 14,
+  "written": 28,
   "source_count": 16,
-  "today_count": 13,
+  "today_count": 27,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,7 +20,7 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "钛媒体",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "name": "The War Zone",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
