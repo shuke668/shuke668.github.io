@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T05:56:44.232Z",
-  "scanned": 16,
-  "written": 32,
+  "updated_at": "2026-12-27T13:32:08.541Z",
+  "scanned": 18,
+  "written": 36,
   "source_count": 16,
-  "today_count": 36,
+  "today_count": 54,
   "sources": [
     {
       "name": "Hacker News",
       "ok": true,
-      "items": 2,
+      "items": 3,
       "error": ""
     },
     {
@@ -32,19 +32,19 @@
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "爱范儿",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
       "name": "少数派",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
