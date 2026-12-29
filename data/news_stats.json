@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T04:41:16.511Z",
-  "scanned": 19,
-  "written": 38,
+  "updated_at": "2026-12-29T13:39:14.552Z",
+  "scanned": 27,
+  "written": 54,
   "source_count": 16,
-  "today_count": 40,
+  "today_count": 67,
   "sources": [
     {
       "name": "Hacker News",
@@ -26,13 +26,13 @@
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "BBC World",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "NYT World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
     {
       "name": "Defense News",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": ""
     },
     {
