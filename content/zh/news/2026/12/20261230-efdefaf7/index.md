@@ -1,0 +1,20 @@
+---
+title: "Turkey says Russian S-400s have left the country, paving the way for F-35?"
+date: 2026-12-30T15:19:01.000Z
+kind: flash
+categories: ["defense"]
+tags: []
+summary: "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], w…"
+source_name: "Breaking Defense"
+source_url: "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35"
+source_time: 2026-12-30T15:19:01.000Z
+featured: false
+draft: false
+---
+US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], w…
+
+[阅读原文 →](https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35)
+
+---
+
+*本条由抓取脚本自动生成，仅含标题与摘要，版权归来源方所有。*
