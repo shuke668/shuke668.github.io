@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T07:59:54.606Z",
-  "scanned": 22,
-  "written": 44,
+  "updated_at": "2026-12-31T16:29:40.395Z",
+  "scanned": 29,
+  "written": 58,
   "source_count": 16,
-  "today_count": 57,
+  "today_count": 5,
   "sources": [
     {
       "name": "Hacker News",
@@ -20,19 +20,19 @@
     {
       "name": "TechCrunch",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": ""
     },
     {
       "name": "MIT Tech Review",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "name": "The Verge",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
@@ -62,19 +62,19 @@
     {
       "name": "The Guardian World",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
       "name": "NYT World",
       "ok": true,
-      "items": 0,
+      "items": 3,
       "error": ""
     },
     {
       "name": "华尔街见闻",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -98,7 +98,7 @@
     {
       "name": "Breaking Defense",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": ""
     }
   ]
